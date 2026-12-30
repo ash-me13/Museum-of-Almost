@@ -1,5 +1,5 @@
 /* Variables */
-:root{
+:root {
     --paper: #F0EEE8;
     --ink: #171717;
     --accent: #D52B24;
@@ -7,7 +7,7 @@
 }
 
 /* Global set */
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -15,14 +15,14 @@
 
 
 /* Body */
-body{
+body {
     background: var(--paper);
     color: var(--ink);
     font-family: 'DM Sans', sans-serif;
 }
 
 /* Header */
-.site-header{
+.site-header {
     padding: 25px 5%;
     display: flex;
     justify-content: space-between;
@@ -32,7 +32,7 @@ body{
 }
 
 /* Brand */
-.brand{
+.brand {
     color: var(--ink);
     text-decoration: none;
     font-family: 'Space Grotesk', sans-serif;
@@ -43,8 +43,8 @@ body{
     text-transform: uppercase;
 }
 
-.brand span{
-    color: var(--ink);
+.brand span {
+    color: var(--accent);
 }
 
 /* Navigation */
@@ -62,12 +62,33 @@ body{
 }
 
 /* Hero Section */
-.hero{
+.hero {
     padding: 100px 5% 90px;
+    position: relative;
+}
+
+/* Exhibition Stamp */
+.hero-stamp {
+    position: absolute;
+    top: 25px;
+    right: 5%;
+    border: 1px solid var(--accent);
+    padding: 10px 14px;
+    transform: rotate(-4deg);
+    z-index: 1;
+}
+
+.hero-stamp span {
+    display: block;
+    color: var(--accent);
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.5em;
 }
 
 /* Exhibition label */
-.hero-label{
+.hero-label {
     font-family: 'Space Mono', monospace;
     font-size: 11px;
     letter-spacing: 0.08em;
@@ -75,7 +96,7 @@ body{
 }
 
 /* Main Headline */
-.hero-title{
+.hero-title {
     font-family: 'Space Grotesk', sans-serif;
     font-size: clamp(45px, 8vw, 120px);
     font-weight: 700;
@@ -84,16 +105,68 @@ body{
 }
 
 /* Red highlight */
-.hero-title span{
+.hero-title span {
     display: block;
     color: var(--accent);
 }
 
 /* Description */
-.hero-description{
+.hero-description {
     max-width: 520px;
     margin-top: 35px;
     font-family: 'DM Sans', sans-serif;
     font-size: 17px;
     line-height: 1.6;
+}
+
+/* Hero Details */
+.hero-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+
+    margin-top: 90px;
+    padding-top: 25px;
+
+    border-top: 1px solid var(--ink);
+}
+
+/* Detail Items */
+.detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.detail-number {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: -0.06em;
+}
+
+.detail-item h2 {
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.04em;
+}
+
+.detail-item p:last-child {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+    .hero-details {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero-stamp {
+        padding: 7px 9px;
+    }
+
+    .hero-stamp span {
+        font-size: 8px;
+    }
 }
