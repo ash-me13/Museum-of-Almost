@@ -1,0 +1,99 @@
+/* Variables */
+:root{
+    --paper: #F0EEE8;
+    --ink: #171717;
+    --accent: #D52B24;
+    --concrete: #B8B5AC;
+}
+
+/* Global set */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Body */
+body{
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* Header */
+.site-header{
+    padding: 25px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--ink);
+    /* flex-direction: row-reverse; */
+}
+
+/* Brand */
+.brand{
+    color: var(--ink);
+    text-decoration: none;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+    text-transform: uppercase;
+}
+
+.brand span{
+    color: var(--ink);
+}
+
+/* Navigation */
+.main-nav {
+    display: flex;
+    gap: 35px;
+}
+
+.main-nav a {
+    color: var(--ink);
+    text-decoration: none;
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.04em;
+}
+
+/* Hero Section */
+.hero{
+    padding: 100px 5% 90px;
+}
+
+/* Exhibition label */
+.hero-label{
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    margin-bottom: 35px;
+}
+
+/* Main Headline */
+.hero-title{
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(45px, 8vw, 120px);
+    font-weight: 700;
+    line-height: 0.95;
+    letter-spacing: -0.07em;
+}
+
+/* Red highlight */
+.hero-title span{
+    display: block;
+    color: var(--accent);
+}
+
+/* Description */
+.hero-description{
+    max-width: 520px;
+    margin-top: 35px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+}
